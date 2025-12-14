@@ -1,0 +1,6 @@
+__pucache__/
+*.pyc
+db.sqlite3
+.env
+.idea/
+venv/
